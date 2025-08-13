@@ -1,0 +1,31 @@
+{
+  "name": "bid-project",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node scripts/bid-app.ts",
+    "build": "tsc",
+    "exe": "pkg dist/scripts/bid-app.js --targets node18-win-x64 --output sap-bid.exe"
+  },
+  "pkg": {
+    "scripts": "dist/bid-app.js",
+    "assets": [
+      "credentials.xlsx"
+    ]
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "@types/node-fetch": "^2.6.13",
+    "playwright": "^1.54.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "node-fetch": "^2.7.0",
+    "xlsx": "^0.18.5"
+  }
+}
